@@ -1,6 +1,7 @@
 # Local SLM Ollama Lab
 
 <p align="center"><strong>A browser-based control panel for connecting to a local Ollama server, managing models, chatting, and running lightweight comparisons.</strong></p>
+**Live link:** [https://local-slm-ollama-lab.vercel.app/](https://local-slm-ollama-lab.vercel.app/)
 
 <p align="center">Vanilla JavaScript · Ollama REST API · Local-first</p>
 
@@ -17,6 +18,11 @@ The static dashboard talks directly to an Ollama instance at the configured URL 
 - Remembers the configured endpoint in this browser
 
 ## Architecture
+
+![local-slm-ollama-lab architecture map](docs/images/local-slm-ollama-lab-architecture.png)
+
+[Architecture notes](docs/architecture.md) · [Editable SVG](docs/images/local-slm-ollama-lab-architecture.svg)
+
 
 ```mermaid
 flowchart LR

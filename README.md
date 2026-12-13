@@ -7,6 +7,12 @@
 
 <p align="center">Vanilla JavaScript · Ollama REST API · Local-first</p>
 
+## Hosted demo preview
+
+The public static page labels its benchmark values as simulated. It cannot connect to a visitor's localhost Ollama server until the user runs Ollama locally and configures the allowed origin.
+
+![Local SLM Lab dashboard with simulated benchmark estimates clearly labeled](docs/screenshots/local-slm-simulated-benchmark.webp)
+
 ## Project overview
 
 The static dashboard talks directly to an Ollama instance at the configured URL (default `http://localhost:11434`). The client code reads installed/running models, sends chat and generation requests, and supports model pull and delete actions. The selected Ollama URL is saved in browser local storage.

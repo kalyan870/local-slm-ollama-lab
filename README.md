@@ -1,5 +1,7 @@
 # Local SLM Ollama Lab
 
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Flocal-slm-ollama-lab-181717?style=flat-square&logo=github)](https://github.com/kalyan870/local-slm-ollama-lab) [![Primary language](https://img.shields.io/badge/Primary%20language-CSS-2563eb?style=flat-square)](https://github.com/kalyan870/local-slm-ollama-lab) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://local-slm-ollama-lab.vercel.app/)
+
 <p align="center"><strong>A browser-based control panel for connecting to a local Ollama server, managing models, chatting, and running lightweight comparisons.</strong></p>
 **Live link:** [https://local-slm-ollama-lab.vercel.app/](https://local-slm-ollama-lab.vercel.app/)
 

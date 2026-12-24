@@ -7,6 +7,12 @@
 
 <p align="center">Vanilla JavaScript · Ollama REST API · Local-first</p>
 
+## Live preview
+
+![Live preview of Local SLM Ollama Lab](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://local-slm-ollama-lab.vercel.app/)
+
 ## Hosted demo preview
 
 The public static page labels its benchmark values as simulated. It cannot connect to a visitor's localhost Ollama server until the user runs Ollama locally and configures the allowed origin.
